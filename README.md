@@ -69,7 +69,7 @@ mentor-portal/
 ### 2️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/mentor-portal.git
+git clone https://github.com/OwenWarlz/ADBU-MentorConnect-.git
 ```
 
 ---
