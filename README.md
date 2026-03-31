@@ -1,4 +1,4 @@
-# 🎓 Mentor-Mentee Management Portal
+# 🎓 ADBU MentorConnect : A Mentor-Mentee Management System
 
 A full-featured, responsive web application designed to manage mentor–mentee relationships in academic institutions. The system provides secure authentication, role-based dashboards, real-time communication, and administrative controls.
 
