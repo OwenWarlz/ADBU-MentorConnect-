@@ -136,7 +136,7 @@ http://localhost/mentor-portal/
 ## 🎥 Video Demonstration
 
 👉 **Watch the Project Demo:**
-(Paste your YouTube link here)
+https://youtu.be/fFX7jSoSWqA?si=U4XkH_1vTlFt0pla
 
 ---
 
